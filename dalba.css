@@ -1,0 +1,31 @@
+:root{--paper:#fcfaf5;--wash:#f4eee2;--rule:#dfd7c8;--ink:#24221d;--ink-2:#51483d;--muted:#60564a;--accent:#a16d36;--accent-text:#72491b;--accent-wash:#f3e5ca}
+.top{background:rgba(252,250,245,.96)}
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(250px,1fr);align-items:center;gap:30px;min-height:415px;margin:28px 0 0;padding:clamp(22px,6vw,66px);background:#eee3cf;border-radius:20px}
+.eyebrow{color:var(--accent-text);font-size:14px;font-weight:600}
+.hero h1{margin:0 0 14px;font-size:clamp(33px,5.9vw,67px);line-height:1.12;letter-spacing:-.065em}
+.hero .lede{font-size:17px;max-width:33em}
+.cta{display:inline-flex;gap:14px;align-items:center;color:#fff;background:#302922;padding:10px 17px;margin-top:20px;text-decoration:none;border-radius:6px;font-weight:600}
+.cta:hover{color:#fff;background:#553d25}
+.product{margin:0;text-align:center;background:radial-gradient(ellipse,#e4cba4 0%,transparent 70%)}
+.product img{display:block;width:100%;height:auto;max-width:355px;margin:0 auto}
+.product figcaption a{font-size:12px}
+.dashboard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;background:#fffdf9}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule)}
+thead th{background:#eee7d9;color:var(--ink);white-space:nowrap}
+table td:not(:first-child){font-variant-numeric:tabular-nums}
+td:first-child small{display:block;color:var(--muted)}
+select,input[type=file],button{font:inherit}
+select{padding:5px 10px;max-width:100%;border:1px solid #b8aa94;background:#fffdf8;border-radius:5px}
+input[type=file]{max-width:100%;margin:8px}
+.rule-note{margin:12px 0}
+.funnel-step{margin:10px 0}
+.funnel-label{display:flex;justify-content:space-between;gap:12px}
+.funnel-step meter{width:100%;accent-color:var(--accent)}
+.mock b{display:block;font-size:28px;color:var(--ink)}
+.mock p{margin:5px 0}
+.test-line,.decision{background:#f3e5ca;border-radius:5px;padding:8px 12px;color:#54380f}
+.decision{margin-top:12px;font-weight:600}
+@media(max-width:720px){.hero,.dashboard{grid-template-columns:1fr}.product img{max-width:225px}.fresh{font-size:11px}.mark{font-size:16px}th,td{padding:8px}.hero-copy{order:0}.product{order:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

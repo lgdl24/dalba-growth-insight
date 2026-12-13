@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0819.2015                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='6fffef89390be4a5f73b86984ee15ea63414fa38cf6220b5fcc73ba792f37c32' _.fcp.WorkbookFingerprinting.true...creator-author-id='6fffef89390be4a5f73b86984ee15ea63414fa38cf6220b5fcc73ba792f37c32' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='f101f0ce2abd9904804439ff3f502beb08a921343f24451f2a530478736ba8ea' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='f101f0ce2abd9904804439ff3f502beb08a921343f24451f2a530478736ba8ea' original-version='18.1' source-build='2026.2.2 (20262.26.0819.2015)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource inline='true' name='Clipboard_20261213T084501' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Clipboard_20261213T084501' name='Clipboard_20261213T084501leaf'>
+            <connection class='textscan' directory='Data' filename='01_주간_광고.csv' />
+          </named-connection>
+        </named-connections>
+        <relation connection='Clipboard_20261213T084501leaf' name='Clipboard_20261213T084501#txt' table='[Clipboard_20261213T084501#txt]' type='table' />
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Clipboard_20261213T084501' datatype='table' name='[__tableau_internal_object_id__].[Clipboard_20261213T084501]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;대한민국&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Clipboard_20261213T084501' id='Clipboard_20261213T084501'>
+            <properties context=''>
+              <relation connection='Clipboard_20261213T084501leaf' name='Clipboard_20261213T084501#txt' table='[Clipboard_20261213T084501#txt]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='01_주간_광고' inline='true' name='federated.1vz9b3y1e4roqn1cb37pb0b26rdf' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='01_주간_광고' name='textscan.12gcwq30gvizqj1g86w730ymrkhp'>
+            <connection class='textscan' directory='Data' filename='01_주간_광고.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.12gcwq30gvizqj1g86w730ymrkhp' name='01_주간_광고.csv' table='[01_주간_광고#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='ko_KR' separator=','>
+            <column datatype='string' name='기간' ordinal='0' />
+            <column datatype='string' name='매체' ordinal='1' />
+            <column datatype='string' name='캠페인' ordinal='2' />
+            <column datatype='integer' name='광고비' ordinal='3' />
+            <column datatype='integer' name='노출' ordinal='4' />
+            <column datatype='integer' name='링크 클릭' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[01_주간_광고.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;ko&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₩&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;ko_KR&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>기간</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[기간]</local-name>
+            <parent-name>[01_주간_광고.csv]</parent-name>
+            <remote-alias>기간</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LKO_RKR' />
+            <object-id>[01_주간_광고.csv_6AF904EF0E1846BEA3ACC54804833537]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>매체</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[매체]</local-name>
+            <parent-name>[01_주간_광고.csv]</parent-name>
+            <remote-alias>매체</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LKO_RKR' />
+            <object-id>[01_주간_광고.csv_6AF904EF0E1846BEA3ACC54804833537]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>캠페인</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[캠페인]</local-name>
+            <parent-name>[01_주간_광고.csv]</parent-name>
+            <remote-alias>캠페인</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LKO_RKR' />
+            <object-id>[01_주간_광고.csv_6AF904EF0E1846BEA3ACC54804833537]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>광고비</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[광고비]</local-name>
+            <parent-name>[01_주간_광고.csv]</parent-name>
+            <remote-alias>광고비</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_주간_광고.csv_6AF904EF0E1846BEA3ACC54804833537]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>노출</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[노출]</local-name>
+            <parent-name>[01_주간_광고.csv]</parent-name>
+            <remote-alias>노출</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_주간_광고.csv_6AF904EF0E1846BEA3ACC54804833537]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>링크 클릭</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[링크 클릭]</local-name>
+            <parent-name>[01_주간_광고.csv]</parent-name>
+            <remote-alias>링크 클릭</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_주간_광고.csv_6AF904EF0E1846BEA3ACC54804833537]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='01_주간_광고.csv' datatype='table' name='[__tableau_internal_object_id__].[01_주간_광고.csv_6AF904EF0E1846BEA3ACC54804833537]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;대한민국&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='01_주간_광고.csv' id='01_주간_광고.csv_6AF904EF0E1846BEA3ACC54804833537'>
+            <properties context=''>
+              <relation connection='textscan.12gcwq30gvizqj1g86w730ymrkhp' name='01_주간_광고.csv' table='[01_주간_광고#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='ko_KR' separator=','>
+                  <column datatype='string' name='기간' ordinal='0' />
+                  <column datatype='string' name='매체' ordinal='1' />
+                  <column datatype='string' name='캠페인' ordinal='2' />
+                  <column datatype='integer' name='광고비' ordinal='3' />
+                  <column datatype='integer' name='노출' ordinal='4' />
+                  <column datatype='integer' name='링크 클릭' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='시트 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource name='Clipboard_20261213T084501' />
+          </datasources>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{87399409-C73F-4AC4-AA03-37C721F4E9EB}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='51'>
+    <window class='worksheet' maximized='true' name='시트 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{414E0344-4AF4-4535-B3DF-61823CAE381E}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='384' name='시트 1' width='384'>
+      iVBORw0KGgoAAAANSUhEUgAAAYAAAAGACAYAAACkx7W/AAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAFX0lEQVR4nO3VMQEAIAzAMIZ/z0MGRxMF/Tq7uweAlJmZ+zsCgD8MACDKAACiDAAgygAA
+      ogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDK
+      AACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwA
+      IMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACi
+      DAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoA
+      AKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAg
+      ygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIM
+      ACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAA
+      ogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDK
+      AACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwA
+      IMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACi
+      DAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoA
+      AKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAg
+      ygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIM
+      ACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAA
+      ogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDK
+      AACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwA
+      IMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACi
+      DAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoA
+      AKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAg
+      ygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIM
+      ACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAA
+      ogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDK
+      AACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwA
+      IMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAogwAIMoAAKIMACDKAACi
+      DAAgygAAogwAIMoAAKIMACDKAACiDAAgygAAoh4HPAcAnZVmXAAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>

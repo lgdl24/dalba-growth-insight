@@ -4,19 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f7f3e9">
-  <meta name="description" content="달바 퍼스트 스프레이 세럼의 국내 판매 조건과 그로스 실험을 살펴보는 대시보드">
+  <meta name="description" content="달바 퍼스트 스프레이 세럼의 국내 판매 조건, 광고 주간 리뷰, 자사몰 상세 실험을 살펴보는 대시보드">
   <title>달바 그로스 인사이트 | 이규동</title>
   <link rel="stylesheet" href="./dalba-base.css">
-  <link rel="stylesheet" href="./dalba.css?v=2">
-  <script src="./review-import.js" defer></script>
-  <script src="./dalba.js" defer></script>
+  <link rel="stylesheet" href="./dalba.css?v=3">
+  <script src="./dalba.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
   <header class="top">
     <div class="wrap top-in"><a class="mark" href="./">달바 그로스 인사이트</a><p class="fresh">공개 판매 조건 <time datetime="2026-12-13">2026.12.13 KST</time></p></div>
     <nav class="wrap tabs" aria-label="주요 메뉴">
-      <a href="#brief">브리핑</a><a href="#market">판매 조건</a><a href="#operations">광고·퍼널</a><a href="#experiment">A/B 실험</a><a href="#reviews">리뷰 분석</a>
+      <a href="#brief">브리핑</a><a href="#market">판매 조건</a><a href="#weekly">주간 리뷰</a><a href="#experiment">A/B 실험</a><a href="#next">다음 실험</a><a href="#downloads">자료</a>
     </nav>
   </header>
   <main class="wrap" id="main">
@@ -24,54 +23,86 @@
       <div class="hero-copy">
         <p class="eyebrow">퍼스트 스프레이 세럼 펩타이드 100mL</p>
         <h1 id="title">광고 클릭 이후,<br>고객이 마주하는 가격</h1>
-        <p class="lede">자사몰과 올리브영의 동일 단품을 비교하고, 배송 포함 예상가를 먼저 보여주는 자사몰 실험을 설계했습니다.</p>
-        <a class="cta" href="#market">판매 조건 비교 보기 <span aria-hidden="true">↗</span></a>
+        <p class="lede">자사몰과 올리브영의 같은 단품을 정가 · 세일 · 배송비로 나눠 비교하고, 광고 주간 리뷰에서 자사몰 상세 실험까지 이어서 설계했습니다.</p>
+        <div class="hero-links"><a class="cta" href="#market">판매 조건 비교 보기 <span aria-hidden="true">↗</span></a><a class="cta ghost-cta" href="./downloads/이규동_달바_그로스마케팅_포트폴리오_v2.pdf">포트폴리오 PDF</a></div>
+        <p class="hero-note">판매 조건은 2026.12.13 공개 페이지 관측 · 광고 · 주문 · 실험 수치는 합성 예시</p>
       </div>
       <figure class="hero-visual">
         <img src="./dalba-hero.webp" width="1983" height="793" fetchpriority="high" alt="따뜻한 샴페인 톤 배경 위의 달바 퍼스트 스프레이 세럼">
         <figcaption>AI 생성 이미지 · <a href="https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000043">제품 참고</a></figcaption>
       </figure>
     </section>
+
     <section class="sec" id="market" aria-labelledby="market-title">
-      <div class="sec-head"><h2 id="market-title">같은 단품의 배송비 포함 비교</h2><span class="st real">공개 관측</span></div>
-      <dl class="figs" id="market-metrics"></dl>
-      <div class="sec-head"><label for="offer-filter">판매 조건 범위</label><select id="offer-filter"><option value="all">전체 4건</option><option value="same">달바 동일 단품</option><option value="reference">기획 세트·경쟁품</option></select></div>
-      <div class="scroll"><table><thead><tr><th scope="col">채널·구성</th><th scope="col">표시가</th><th scope="col">기본배송비</th><th scope="col">예상 결제액</th><th scope="col">출처</th></tr></thead><tbody id="offer-rows"></tbody></table></div>
-      <p class="fine rule-note">2026.12.13 KST 상품별 1개, 일반배송 기준. 쿠폰·회원 혜택·지역 추가비 제외. 예상 결제액은 표시가와 기본배송비의 합입니다.</p>
-      <noscript><p>달바 단품 예상 결제액은 자사몰 32,400원, 올리브영 23,900원입니다. 표와 필터를 보려면 JavaScript가 필요합니다.</p></noscript>
+      <div class="sec-head"><h2 id="market-title">같은 100mL, 지금 격차와 세일 종료 후 격차</h2><span class="st real">공개 관측</span></div>
+      <p class="sub">지금 보이는 차이의 대부분은 올리브영의 한시 세일입니다. 세일이 끝나도 남는 차이는 자사몰 단품이 무료배송 기준 3만 원에 100원 모자라 붙는 기본배송비입니다.</p>
+      <dl class="figs figs-3" id="market-metrics"></dl>
+      <div class="sec-head"><label for="offer-filter">판매 조건 범위</label><select id="offer-filter"><option value="all">전체 4건</option><option value="same">달바 동일 단품</option><option value="reference">기획 세트 · 경쟁품</option></select></div>
+      <div class="scroll"><table><thead><tr><th scope="col">채널 · 구성</th><th scope="col">정가</th><th scope="col">지금 판매가</th><th scope="col">일반배송</th><th scope="col">지금 예상 결제액</th><th scope="col">세일 종료 후</th><th scope="col">리뷰 수</th><th scope="col">출처</th></tr></thead><tbody id="offer-rows"></tbody></table></div>
+      <p class="fine rule-note">2026.12.13 KST 상품별 1개, 일반배송 기준. 쿠폰 · 회원 혜택 · 지역 추가비 제외. 정가는 취소선 표시가, 예상 결제액은 판매가와 기본배송비의 합입니다. 원천: <a href="./data/03_공개_판매조건.csv">data/03_공개_판매조건.csv</a></p>
+      <noscript><p>달바 단품 예상 결제액은 자사몰 32,400원, 올리브영 23,900원(20% 세일, 12/30 종료)입니다. 세일 종료 후 격차는 2,500원입니다. 표와 필터를 보려면 JavaScript가 필요합니다.</p></noscript>
     </section>
-    <section class="sec" id="operations" aria-labelledby="operations-title">
-      <div class="sec-head"><h2 id="operations-title">클릭부터 유효 구매까지</h2><span class="st synthetic">합성 운영 예시</span></div>
-      <p class="sub">광고는 매체별로, 퍼널은 상품 상세 세션을 분모로 봅니다. 주문 공통 귀속 전에는 CPA와 순매출 ROAS를 미산출로 둡니다.</p>
+
+    <section class="sec" id="weekly" aria-labelledby="weekly-title">
+      <div class="sec-head"><h2 id="weekly-title">주간 리뷰 · 클릭은 늘었고 유효 구매는 그대로</h2><span class="st synthetic">합성 운영 예시</span></div>
+      <p class="sub">광고는 매체별로, 퍼널은 상품 상세 세션을 분모로 봅니다. 공통 주문 귀속 전이라 구매 1건당 광고비는 참고값으로만 둡니다.</p>
+      <div class="kpis" id="kpi-cards" aria-live="polite"></div>
       <div class="dashboard">
         <div class="panel"><label for="media-filter">광고 매체</label><select id="media-filter"><option value="all">Google + Meta</option><option value="Google">Google</option><option value="Meta">Meta</option></select>
-          <div class="scroll"><table><thead><tr><th scope="col">지표</th><th scope="col">전주</th><th scope="col">이번 주</th></tr></thead><tbody id="ad-rows"></tbody></table></div></div>
-        <div class="panel"><h3>상세 조회 세션 대비 도달률</h3><div id="funnel-rows"></div><p class="fine">매체 필터는 광고 표에 적용됩니다. 퍼널은 대상 SKU 전체의 예시입니다.</p></div>
+          <div class="scroll"><table><thead><tr><th scope="col">지표</th><th scope="col" id="week-prev">전주</th><th scope="col" id="week-cur">이번 주</th></tr></thead><tbody id="ad-rows"></tbody></table></div></div>
+        <div class="panel"><h3>상품 상세 이후 도달률</h3><div id="funnel-rows"></div><p class="fine">퍼널은 대상 SKU 전체의 합성 예시입니다. 매체 필터는 광고 표에만 적용됩니다.</p></div>
       </div>
+      <figure class="tableau">
+        <a href="./assets/tableau-dashboard.webp"><img src="./assets/tableau-dashboard.webp" width="1400" height="843" loading="lazy" alt="Tableau 주간 리뷰 대시보드: 주간 KPI, 매체별 광고비와 링크 클릭, 상품 상세 이후 도달률, 같은 100mL 예상 결제액 분해"></a>
+        <figcaption>Tableau 대시보드 · 같은 data/ CSV로 만든 통합문서 <a href="./downloads/달바_그로스_주간리뷰_v2.twbx" download>.twbx 받기</a></figcaption>
+      </figure>
+      <ol class="steps">
+        <li><b>측정</b> 매체 · 기기별 분모, UTM 누락, GA4 거래 ID와 주문 원장 대사</li>
+        <li><b>판매 조건</b> 품절, 가격 변경, 결제 오류, 올리브영 행사 일정</li>
+        <li><b>상세 페이지</b> 이상이 없으면 배송 포함 예상가 실험 착수</li>
+      </ol>
+      <noscript><p>이번 주 광고비 400만 원(+11.1%), 링크 CPC 400원(−11.1%), 장바구니율 13.00%(−2.63%p), 유효 구매율 2.50%(−0.63%p)입니다.</p></noscript>
     </section>
+
     <section class="sec" id="experiment" aria-labelledby="experiment-title">
       <div class="sec-head"><h2 id="experiment-title">배송 포함 예상가를 먼저 보여주는 실험</h2><span class="st synthetic">합성 결과</span></div>
       <div class="dashboard">
         <div class="panel mock"><h3>A · 현행</h3><b>29,900원</b><p>배송비 2,500원 · 3만 원 이상 무료배송</p></div>
         <div class="panel mock"><h3>B · 예상가 추가</h3><b>29,900원</b><p class="test-line">1개 예상 결제액 32,400원</p><p>기본배송 포함 · 쿠폰과 지역 추가비 제외</p></div>
       </div>
-      <p class="rule-note">최초 적격 방문자를 50:50 배정하고, 7일 내 대상 SKU 유효 구매자율과 배정 방문자당 공헌이익을 확인합니다.</p>
+      <p class="rule-note">올리브영 세일이 끝난 평시 조건에서 자사몰 상품 상세에 처음 도착한 국내 모바일 방문자를 50:50 배정하고, 7일 내 대상 SKU 유효 구매자율과 배정 방문자당 공헌이익을 확인합니다. 군당 약 16,800명이 필요해 주 8,000 상세 세션 기준 모집에 약 30일이 걸립니다.</p>
       <div class="scroll"><table><thead><tr><th scope="col">지표</th><th scope="col">A · 현행</th><th scope="col">B · 예상가 추가</th><th scope="col">차이</th></tr></thead><tbody id="test-rows"></tbody></table></div>
       <p class="decision" id="test-decision"></p>
+      <p class="hyp"><span class="st pending">가설</span> A안은 '3만 원 이상 무료배송'을 보고 다른 상품을 함께 담는 구매가 많고, B안의 '1개 예상 결제액'은 단품 결제를 정해진 금액으로 보여줘 함께 담기를 줄였다고 봅니다. 구매자당 이익은 단품 주문 7,800원, 2개 이상 16,300원으로 가정했습니다.</p>
     </section>
-    <section class="sec" id="reviews" aria-labelledby="reviews-title">
-      <div class="sec-head"><h2 id="reviews-title">달바 리뷰 파일 분석</h2></div>
-      <p class="sub">승인된 CSV 또는 JSON을 넣으면 이 브라우저에서 중복을 제거하고 채널별 감성 분류를 집계합니다. 저장·전송 없이 키워드 규칙으로 분류합니다.</p>
-      <div class="panel">
-        <label for="review-file">리뷰 파일 선택 · 최대 1MB, 500건</label>
-        <input id="review-file" type="file" accept=".csv,.json,text/csv,application/json">
-        <button id="review-template" class="ghost" type="button">빈 CSV 양식 받기</button>
-        <p class="fine rule-note">필수 열 market, channel, product, review_date, text · 선택 열 brand, rating, label, prediction</p>
-        <p id="review-status" role="status">등록된 리뷰 파일이 없습니다.</p>
-        <div class="scroll" id="review-output" hidden><table><thead><tr><th scope="col">시장·채널</th><th scope="col">상품</th><th scope="col">합계</th><th scope="col">긍정</th><th scope="col">부정</th><th scope="col">중립</th><th scope="col">복합</th></tr></thead><tbody id="review-rows"></tbody></table></div>
+
+    <section class="sec" id="next" aria-labelledby="next-title">
+      <div class="sec-head"><h2 id="next-title">다음 실험 · 무료배송까지 100원과 함께 담기</h2><span class="st pending">제안</span></div>
+      <div class="dashboard">
+        <div class="panel mock"><h3>C · 예상가 + 무료배송까지 남은 금액</h3><b>29,900원</b><p class="test-line">1개 예상 결제액 32,400원</p><p class="test-line dark">무료배송까지 100원 남았어요</p><p class="chips"><span>MD 선정 상품 1</span><span>MD 선정 상품 2</span></p></div>
+        <div class="panel"><dl class="plan">
+          <div><dt>비교</dt><dd>B · 예상가 추가 vs C · 남은 금액과 함께 담기 추천</dd></div>
+          <div><dt>주지표</dt><dd>배정 방문자당 공헌이익</dd></div>
+          <div><dt>가드레일</dt><dd>7일 유효 구매자율이 B안보다 낮아지면 중단 검토</dd></div>
+          <div><dt>보조 지표</dt><dd>2개 이상 주문 비중 · 평균 주문 금액 · 추천 상품 담기율</dd></div>
+          <div><dt>착수 조건</dt><dd>추천 상품 재고, 표시 금액과 주문서 금액 일치, 쿠폰 적용 후 무료배송 판정</dd></div>
+        </dl></div>
       </div>
+      <p class="fine rule-note">무료배송 기준을 29,900원으로 낮추는 안은 단품 배송비를 회사가 모두 부담하는 가격 정책이라, 표시 방식 실험과 분리해 MD · 재무 검토로 넘깁니다.</p>
+    </section>
+
+    <section class="sec" id="downloads" aria-labelledby="downloads-title">
+      <div class="sec-head"><h2 id="downloads-title">자료</h2></div>
+      <p class="sub">숫자는 <a href="https://github.com/lgdl24/dalba-growth-insight/blob/main/scripts/facts.py">scripts/facts.py</a> 한 곳에서 만들고, 이 화면과 Tableau가 같은 data/ CSV를 읽습니다.</p>
+      <ul class="files">
+        <li><a href="./downloads/이규동_달바_그로스마케팅_포트폴리오_v2.pdf">포트폴리오 PDF</a><small>8쪽 · 시장 조사, 주간 리뷰, A/B 설계와 결과, 다음 실험</small></li>
+        <li><a href="./downloads/달바_그로스_주간리뷰_v2.twbx" download>Tableau 통합문서 (.twbx)</a><small>원천 CSV 4개 포함 · 대시보드 1200×720</small></li>
+        <li><a href="./downloads/달바_주간리뷰_A-B_실습_v2.xlsx" download>엑셀 실습 파일 (.xlsx)</a><small>주간 리뷰 · 광고 원천 · 퍼널 원천 · 공개 판매 조건 · 실험 판정 · 주문 대사</small></li>
+        <li><a href="https://github.com/lgdl24/dalba-growth-insight/tree/main/data">data/ CSV 5개</a><small>01 주간 광고 · 02 자사몰 퍼널 · 03 공개 판매 조건 · 04 판매 조건 분해 · 05 주간 KPI</small></li>
+        <li><a href="https://github.com/lgdl24/dalba-growth-insight">GitHub 저장소</a><small>사이트 소스, facts.py, Tableau 생성 스크립트</small></li>
+      </ul>
     </section>
   </main>
-  <footer class="wrap foot"><p>이규동 · 달바 그로스 마케팅 지원용 개인 프로젝트</p><p>기반 프로젝트 <a href="https://github.com/lgdl24/kbeauty-insight">K-Beauty Insight</a></p></footer>
+  <footer class="wrap foot"><p>이규동 · 달바 그로스 마케팅 지원용 개인 프로젝트 · <a href="https://github.com/lgdl24/dalba-growth-insight">소스 저장소</a></p><p>기반 프로젝트 <a href="https://lgdl24.github.io/kbeauty-insight/">K-Beauty Insight</a></p></footer>
 </body>
 </html>

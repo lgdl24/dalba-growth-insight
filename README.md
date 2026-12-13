@@ -6,6 +6,6 @@
 - Google·Meta 광고, 자사몰 퍼널과 A/B 결과는 합성 운영 예시입니다. 실제 캠페인 소재와 자사몰 광고 성과는 포함하지 않습니다.
 - 리뷰 파일은 승인된 자료를 사용합니다. 파일 처리는 브라우저 안에서 이루어지고 새로고침하면 화면의 집계가 사라집니다.
 - 원본 [K-Beauty Insight](https://github.com/lgdl24/kbeauty-insight) `b655e4b`의 사이트 스타일, Pretendard와 리뷰 CSV/JSON 검증 모듈을 복사해 사용했습니다.
-- 제품 사진은 [달바 자사몰 상품 페이지](https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000043)에서 확인했습니다. Pretendard 라이선스는 `Pretendard-OFL.txt`에 있습니다.
+- 브리핑 배경은 [달바 자사몰 상품 사진](https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000043)을 참고해 AI로 생성했습니다. Pretendard 라이선스는 `Pretendard-OFL.txt`에 있습니다.
 
 로컬에서는 `python3 -m http.server 8000`으로 실행할 수 있습니다. GitHub Pages의 배포 원천은 `main` 브랜치 루트입니다.
